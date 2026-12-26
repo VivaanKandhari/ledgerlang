@@ -1,14 +1,12 @@
-# LedgerLang — possible Syntax Summit submission
+## LedgerLang project overview
 
-Status: built locally on 17 October 2026; not registered or submitted. Source and demo published on 18 October with approval. Registration age wording still needs organizer clarification; the question has been posted. The source passes all 12 checks, including comparison against an independent permutation oracle on 80 generated networks.
+Verification: the source passes 12 checks, including an independent permutation oracle on 80 generated networks.
 
 Repository: https://github.com/VivaanKandhari/ledgerlang
 
 Unlisted demo: https://youtu.be/XM0k7MYlBp0 (YouTube displays 2:16).
 
-Eligibility question: https://syntax-summit.devpost.com/forum_topics/45585-eligibility-clarification-17-year-old-university-student
-
-Solo entrant: Vivaan Kandhari.
+Project maintainer: Vivaan Kandhari.
 
 ## Pitch
 
